@@ -1,0 +1,3 @@
+cd "/home/codespace/Desktop/Project tool"
+git remote add origin https://github.com/ndibalemaraymond-hue/project-tool.git
+git push -u origin main      
